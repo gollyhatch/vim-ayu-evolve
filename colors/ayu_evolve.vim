@@ -23,6 +23,7 @@ let g:colors_name = 'ayu_evolve'
 
 " Palette: effective values from ayu_evolve and its ayu_dark parent.
 let s:background    = '#020202'
+let s:gutter_bg     = '#0a0a0a'
 let s:foreground    = '#bfbdb6'
 let s:black         = '#0D0D0D'
 let s:blue          = '#59c2ff'
@@ -132,13 +133,13 @@ call s:hi('iCursor', s:dark_gray, s:green, '')
 call s:hi('vCursor', s:dark_gray, s:magenta, '')
 call s:hi('CursorLine', '', s:black, '')
 call s:hi('CursorColumn', '', s:black, '')
-call s:hi('CursorLineNr', s:gray, '', '')
-call s:hi('LineNr', s:dark_gray, '', '')
-call s:hi('LineNrAbove', s:dark_gray, '', '')
-call s:hi('LineNrBelow', s:dark_gray, '', '')
-call s:hi('SignColumn', s:dark_gray, s:background, '')
+call s:hi('CursorLineNr', s:gray, s:gutter_bg, '')
+call s:hi('LineNr', s:dark_gray, s:gutter_bg, '')
+call s:hi('LineNrAbove', s:dark_gray, s:gutter_bg, '')
+call s:hi('LineNrBelow', s:dark_gray, s:gutter_bg, '')
+call s:hi('SignColumn', s:dark_gray, s:gutter_bg, '')
 call s:hi('Folded', s:gray, s:black, '')
-call s:hi('FoldColumn', s:dark_gray, s:background, '')
+call s:hi('FoldColumn', s:dark_gray, s:gutter_bg, '')
 call s:hi('Directory', s:foreground, '', '')
 call s:hi('ErrorMsg', s:red, '', '')
 call s:hi('WarningMsg', s:vibrant_orange, '', '')
